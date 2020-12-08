@@ -1,4 +1,4 @@
-[Hot to migrate from ArthurHub](https://github.com/CanHub/Android-Image-Cropper/wiki/How-to-migrate-Android-Image-Cropper)
+[Hot to migrate from ArthurHub](https://github.com/CanHub/Android-Image-Cropper/wiki/%F0%9F%9A%A8-How-to-migrate-Android-Image-Cropper--%F0%9F%9A%A8)
 
 ### Start
 - [[Using built-in Crop Image Activity.|Using built-in CropImageActivity]]
