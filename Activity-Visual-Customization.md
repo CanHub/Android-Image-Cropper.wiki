@@ -34,7 +34,7 @@ CropImage.activity(imageUri)
 The activity is derived from `AppCompatActivity` which requires that its theme to derive from `Theme.AppCompat`.  
 If your main theme is one of `*.NoActionBar` sub-theme's you must override `CropImageActivity` theme in the manifest with theme that includes action bar:
 ```xml
-<activity android:name="com.theartofdev.edmodo.cropper.CropImageActivity"
+<activity android:name="com.canhub.cropper.CropImageActivity"
           android:theme="@style/Theme.AppCompat"/>
 ```
 
