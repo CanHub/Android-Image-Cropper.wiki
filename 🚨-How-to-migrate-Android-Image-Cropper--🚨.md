@@ -2,7 +2,7 @@
 
 # Add the new library into build gradle
 
-### 1. Update gradles and implement it
+### Update gradles and implement it
 - On project root `build.gradle`
 
 ```groovy
