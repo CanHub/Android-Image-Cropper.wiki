@@ -21,7 +21,7 @@ implementation 'com.theartofdev.edmodo:android-image-cropper:2.8.0'
 ``` 
 to 
 ```groovy
-implementation 'com.canhub.cropper:android-image-cropper:${version}'
+implementation 'com.github.CanHub:Android-Image-Cropper:${version}'
 ```
 
 # Update imports
