@@ -1,4 +1,6 @@
 ## uri.getPath() return "content://" and not "file://"
+- Being fixed here: https://github.com/CanHub/Android-Image-Cropper/pull/107
+
 With the new Android 11 rollout, the permissions for storage changed ([Read More](https://developer.android.com/about/versions/11/privacy/storage)) because of this the app is enforce to use **scope storage** and not **external storage**.
 
 We understand this cause some issues with how the library was used before, but was an Android OS update that we need adapt. If you know another possible solution that won't break any OS please open on PR for it! Thanks
