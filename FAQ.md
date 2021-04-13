@@ -1,21 +1,3 @@
-## uri.getPath() return "content://" and not "file://"
-- Being fixed here: https://github.com/CanHub/Android-Image-Cropper/pull/107
-
-With the new Android 11 rollout, the permissions for storage changed ([Read More](https://developer.android.com/about/versions/11/privacy/storage)) because of this the app is enforce to use **scope storage** and not **external storage**.
-
-We understand this cause some issues with how the library was used before, but was an Android OS update that we need adapt. If you know another possible solution that won't break any OS please open on PR for it! Thanks
-
-- You can see this case when using the [taken photos guide](https://developer.android.com/training/camera/photobasics)
-> Note: We are using getUriForFile(Context, String, File) which returns a content:// URI. For more recent apps targeting Android 7.0 (API level 24) and higher, passing a file:// URI across a package boundary causes a FileUriExposedException. Therefore, we now present a more generic way of storing images using a FileProvider.
-
-- [Deprecate WRITE_EXTERNAL_STORAGE permission](https://developer.android.com/training/data-storage/shared/media#scoped_storage_enabled)
-```xml
-<uses-permission android:name="android.permission.WRITE_EXTERNAL_STORAGE"
-                 android:maxSdkVersion="28" />
-```
-
-- [Android 11 Storage FAQ](https://medium.com/androiddevelopers/android-11-storage-faq-78cefea52b7c)
-
 ## How to start the crop rectangle to completely fit the image?
 Use `cropInitialCropWindowPaddingRatio` attribute and set it to 0.
 
