@@ -9,7 +9,7 @@ CropImage.activity(imageUri)
 ```
 or on `CropImageView`:
 ```xml
-<com.theartofdev.edmodo.cropper.CropImageView
+<com.canhub.cropper.CropImageView
   xmlns:custom="http://schemas.android.com/apk/res-auto"
   android:id="@+id/cropImageView"
   android:layout_width="match_parent"
@@ -33,7 +33,7 @@ CropImage.activity(imageUri)
 ```
 or on `CropImageView`:
 ```xml
-<com.theartofdev.edmodo.cropper.CropImageView
+<com.canhub.cropper.CropImageView
   xmlns:custom="http://schemas.android.com/apk/res-auto"
   android:id="@+id/cropImageView"
   android:layout_width="match_parent"
