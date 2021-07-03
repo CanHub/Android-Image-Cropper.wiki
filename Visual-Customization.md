@@ -1,3 +1,5 @@
+# 🚨 This need update, please if you pass here and have time open a ISSUE with an update text. 🚨
+
 ![visual customization](https://raw.githubusercontent.com/CanHub/Android-Image-Cropper/main/art/visual%20customization.png)
 
 All customization properties can be set as attributes on `CropImageView` (`crop` prefix):
