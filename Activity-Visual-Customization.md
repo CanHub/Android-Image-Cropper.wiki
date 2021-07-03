@@ -1,3 +1,5 @@
+# 🚨 This need update, please if you pass here and have time open a ISSUE with an update text. 🚨
+
 ![activity visual customization](https://raw.githubusercontent.com/CanHub/Android-Image-Cropper/main/art/activity%20visual%20customization.png)
 
 Most Action Bar visuals can be customized using standard theming:
