@@ -1,4 +1,4 @@
-# This need update, please if you pass here and have time open a ISSUE with a update text.
+# 🚨 This need update, please if you pass here and have time open a ISSUE with an update text. 🚨
 
 *Originally posted on by blog: [Android Image Cropper async support and custom progress UI](https://theartofdev.com/2016/01/15/android-image-cropper-async-support-and-custom-progress-ui/).*
 
