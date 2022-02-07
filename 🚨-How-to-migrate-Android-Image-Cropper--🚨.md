@@ -45,3 +45,10 @@ to
 ```groovy
 <com.canhub.cropper.CropImageView
 ```
+
+# Android contracts
+
+With one of the latest release we change how we return values from the library call. 
+
+Please check our samples folder (we have one in Java that the community built) so you can use the Activity Contracts. 
+If you don't wanna do this now, you can use the latest version with the deprecated methods https://github.com/CanHub/Android-Image-Cropper/releases/tag/3.3.6
