@@ -1,4 +1,5 @@
-> Is really easy
+> Is really easy to version [3.3.6](https://github.com/CanHub/Android-Image-Cropper/releases/tag/3.3.6)
+> For the version 4+ you need to use Activity Contracts, [why we did this](https://github.com/CanHub/Android-Image-Cropper/issues/26)
 
 # Add the new library into build gradle
 
